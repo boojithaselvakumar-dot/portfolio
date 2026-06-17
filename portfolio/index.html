@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boojitha | Portfolio - Artificial Intelligence & Data Science Student</title>
+    <meta name="description" content="Professional portfolio of Boojitha, an AI & Data Science B.Tech Student at Krishnasamy College of Engineering and Technology. View academic records, achievements, projects, and skills.">
+    <meta name="keywords" content="Boojitha, Portfolio, AI, Data Science, Python, Machine Learning, Krishnasamy College of Engineering, B.Tech">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Glow Effects -->
+    <div class="ambient-bg">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+    
+    <!-- Cybernetic Grid Overlay -->
+    <div class="cyber-grid"></div>
+
+    <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span>BOOJITHA</span><span class="logo-dot"></span>
+            </a>
+            
+            <!-- Checkbox Menu Toggle -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+            
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+    <section class="hero-section container" id="home">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="cyber-badge">
+                    <span class="cyber-badge-dot"></span>
+                    AI & Data Science Student
+                </div>
+                <h1 class="hero-title">
+                    Hi, I am <br>
+                    <span class="grad-text">Boojitha</span>
+                </h1>
+                
+                <!-- Typing Effect Subtitle -->
+                <div class="typing-container">
+                    Artificial Intelligence & Data Science Student
+                </div>
+                
+                <h2 class="hero-tagline">
+                    "Building Intelligent Solutions with AI, Data, and Innovation"
+                </h2>
+                
+                <p class="hero-description">
+                    Currently pursuing B.Tech in Artificial Intelligence & Data Science (2nd Year) at Krishnasamy College of Engineering and Technology. Focused on transforming complex structured data into intelligent machine learning pipelines.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="avatar-glow-ring"></div>
+                <div class="hero-svg-container">
+                    <!-- Custom Futuristic AI Brain Vector Graphic -->
+                    <svg viewBox="0 0 500 500" class="hero-svg" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="cyber-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#00f2fe" />
+                                <stop offset="100%" stop-color="#bd00ff" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Grid Matrix Layer -->
+                        <g stroke="rgba(255, 255, 255, 0.02)" stroke-width="1">
+                            <line x1="50" y1="0" x2="50" y2="500" />
+                            <line x1="150" y1="0" x2="150" y2="500" />
+                            <line x1="250" y1="0" x2="250" y2="500" />
+                            <line x1="350" y1="0" x2="350" y2="500" />
+                            <line x1="450" y1="0" x2="450" y2="500" />
+                            <line x1="0" y1="50" x2="500" y2="50" />
+                            <line x1="0" y1="150" x2="500" y2="150" />
+                            <line x1="0" y1="250" x2="500" y2="250" />
+                            <line x1="0" y1="350" x2="500" y2="350" />
+                            <line x1="0" y1="450" x2="500" y2="450" />
+                        </g>
+                        
+                        <!-- Neural Orbit Lines -->
+                        <circle cx="250" cy="250" r="180" fill="none" stroke="url(#cyber-grad)" stroke-width="1.5" stroke-dasharray="12 18" class="orbit-rotate-ccw" />
+                        <circle cx="250" cy="250" r="140" fill="none" stroke="rgba(0, 242, 254, 0.25)" stroke-width="2.5" stroke-dasharray="180 50" class="orbit-rotate-cw" />
+                        <circle cx="250" cy="250" r="100" fill="none" stroke="rgba(189, 0, 255, 0.3)" stroke-width="1" stroke-dasharray="6 8" class="orbit-rotate-ccw" />
+                        
+                        <!-- Core Neural Network Graph -->
+                        <g>
+                            <!-- Connections (cyber lines) -->
+                            <line x1="250" y1="250" x2="120" y2="170" stroke="rgba(0, 242, 254, 0.6)" stroke-width="1.5" class="cyber-line c-l-1" />
+                            <line x1="250" y1="250" x2="130" y2="330" stroke="rgba(0, 242, 254, 0.6)" stroke-width="1.5" class="cyber-line c-l-2" />
+                            <line x1="250" y1="250" x2="380" y2="170" stroke="rgba(189, 0, 255, 0.6)" stroke-width="1.5" class="cyber-line c-l-3" />
+                            <line x1="250" y1="250" x2="370" y2="330" stroke="rgba(189, 0, 255, 0.6)" stroke-width="1.5" class="cyber-line c-l-4" />
+                            <line x1="250" y1="250" x2="250" y2="110" stroke="url(#cyber-grad)" stroke-width="2" class="cyber-line c-l-5" />
+                            <line x1="250" y1="250" x2="250" y2="390" stroke="url(#cyber-grad)" stroke-width="2" class="cyber-line c-l-6" />
+
+                            <!-- Inter-node connections -->
+                            <line x1="120" y1="170" x2="250" y2="110" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                            <line x1="380" y1="170" x2="250" y2="110" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                            <line x1="130" y1="330" x2="250" y2="390" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                            <line x1="370" y1="330" x2="250" y2="390" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                            <line x1="120" y1="170" x2="130" y2="330" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                            <line x1="380" y1="170" x2="370" y2="330" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+
+                            <!-- Pulsing Nodes -->
+                            <g transform="translate(120, 170)" class="pulsing-node-group" style="animation-delay: 0s;">
+                                <circle cx="0" cy="0" r="7" fill="#00f2fe" />
+                                <circle cx="0" cy="0" r="14" fill="none" stroke="#00f2fe" stroke-width="1" opacity="0.5" />
+                            </g>
+                            <g transform="translate(130, 330)" class="pulsing-node-group" style="animation-delay: -0.7s;">
+                                <circle cx="0" cy="0" r="7" fill="#00f2fe" />
+                                <circle cx="0" cy="0" r="14" fill="none" stroke="#00f2fe" stroke-width="1" opacity="0.5" />
+                            </g>
+                            <g transform="translate(380, 170)" class="pulsing-node-group" style="animation-delay: -1.4s;">
+                                <circle cx="0" cy="0" r="7" fill="#bd00ff" />
+                                <circle cx="0" cy="0" r="14" fill="none" stroke="#bd00ff" stroke-width="1" opacity="0.5" />
+                            </g>
+                            <g transform="translate(370, 330)" class="pulsing-node-group" style="animation-delay: -2.1s;">
+                                <circle cx="0" cy="0" r="7" fill="#bd00ff" />
+                                <circle cx="0" cy="0" r="14" fill="none" stroke="#bd00ff" stroke-width="1" opacity="0.5" />
+                            </g>
+                            <g transform="translate(250, 110)" class="pulsing-node-group" style="animation-delay: -0.35s;">
+                                <circle cx="0" cy="0" r="9" fill="url(#cyber-grad)" />
+                                <circle cx="0" cy="0" r="18" fill="none" stroke="#00f2fe" stroke-width="1.5" opacity="0.5" />
+                            </g>
+                            <g transform="translate(250, 390)" class="pulsing-node-group" style="animation-delay: -1.75s;">
+                                <circle cx="0" cy="0" r="9" fill="url(#cyber-grad)" />
+                                <circle cx="0" cy="0" r="18" fill="none" stroke="#bd00ff" stroke-width="1.5" opacity="0.5" />
+                            </g>
+
+                            <!-- Core Processor -->
+                            <g transform="translate(250, 250)">
+                                <rect x="-24" y="-24" width="48" height="48" rx="8" fill="#06040b" stroke="url(#cyber-grad)" stroke-width="2.5" />
+                                <circle cx="0" cy="0" r="12" fill="none" stroke="#00f2fe" stroke-width="2" opacity="0.8">
+                                    <animate attributeName="r" values="8;16;8" dur="4s" repeatCount="indefinite" />
+                                    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="4s" repeatCount="indefinite" />
+                                </circle>
+                                <circle cx="0" cy="0" r="4" fill="#00f2fe" />
+                            </g>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       ABOUT ME SECTION
+       ========================================== -->
+    <section class="section container" id="about">
+        <div class="section-title-wrap">
+            <span class="section-subtitle">Bio Data</span>
+            <h2 class="section-title">About Me</h2>
+        </div>
+        
+        <div class="glass-card about-card">
+            <div class="avatar-placeholder">
+                <div class="avatar-svg-box">
+                    <div class="avatar-image-svg">
+                        <!-- Futuristic Vector AI Avatar Image -->
+                        <svg viewBox="0 0 200 200" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="avatar-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#00f2fe" />
+                                    <stop offset="100%" stop-color="#bd00ff" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Circle grid back -->
+                            <g opacity="0.1">
+                                <circle cx="100" cy="100" r="85" fill="none" stroke="#fff" stroke-width="1" />
+                                <line x1="100" y1="15" x2="100" y2="185" stroke="#fff" />
+                                <line x1="15" y1="100" x2="185" y2="100" stroke="#fff" />
+                            </g>
+                            <!-- Glow head background -->
+                            <circle cx="100" cy="100" r="60" fill="url(#avatar-grad)" opacity="0.1" />
+                            <!-- Futuristic Head Silhouette -->
+                            <path d="M70,140 C70,110 80,85 100,85 C120,85 130,110 130,140 C130,165 70,165 70,140 Z" fill="rgba(255,255,255,0.06)" stroke="url(#avatar-grad)" stroke-width="1.5" />
+                            <circle cx="100" cy="65" r="22" fill="rgba(255,255,255,0.08)" stroke="url(#avatar-grad)" stroke-width="1.5" />
+                            <!-- Cybernetic lines on head -->
+                            <path d="M100,43 L100,60 M78,65 L90,65 M122,65 L110,65" stroke="#00f2fe" stroke-width="1.5" stroke-linecap="round" />
+                            <circle cx="100" cy="65" r="4" fill="#bd00ff" />
+                            <!-- Cyber visor -->
+                            <rect x="86" y="61" width="28" height="6" rx="3" fill="rgba(0, 242, 254, 0.85)" box-shadow="0 0 8px #00f2fe" />
+                            <!-- Connections -->
+                            <line x1="100" y1="87" x2="100" y2="110" stroke="#00f2fe" stroke-width="1.5" stroke-dasharray="3 3" />
+                            <circle cx="100" cy="110" r="3" fill="#bd00ff" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-text">
+                <h3>B.Tech - Artificial Intelligence & Data Science</h3>
+                <p>
+                    Motivated Artificial Intelligence & Data Science student with strong interest in Python, Machine Learning, Data Analytics, and AI technologies. Seeking opportunities to apply technical knowledge and problem-solving skills through internships and real-world projects.
+                </p>
+                
+                <div class="about-stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value">2nd Year</div>
+                        <div class="stat-label">Year of Study</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">8.5 CGPA</div>
+                        <div class="stat-label">Academic Standing</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">2028</div>
+                        <div class="stat-label">Expected Graduation</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">KCET</div>
+                        <div class="stat-label">Institution</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       EDUCATION TIMELINE SECTION
+       ========================================== -->
+    <section class="section container" id="education">
+        <div class="section-title-wrap">
+            <span class="section-subtitle">Milestones</span>
+            <h2 class="section-title">Education Timeline</h2>
+        </div>
+        
+        <div class="timeline-container">
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item">
+                <div class="timeline-badge"></div>
+                <div class="glass-card timeline-content">
+                    <span class="timeline-date">2024 - 2028</span>
+                    <h3 class="timeline-title">B.Tech in Artificial Intelligence & Data Science</h3>
+                    <h4 class="timeline-subtitle">Krishnasamy College of Engineering and Technology</h4>
+                    <p class="timeline-details">
+                        Focused on study of algorithmic structures, Python computational libraries, database querying models, and data analytical structures.
+                    </p>
+                    <div class="timeline-gpa">Current CGPA: 8.5/10</div>
+                </div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item">
+                <div class="timeline-badge"></div>
+                <div class="glass-card timeline-content">
+                    <span class="timeline-date">2022 - 2023</span>
+                    <h3 class="timeline-title">Higher Secondary</h3>
+                    <h4 class="timeline-subtitle">SVGGHSS</h4>
+                    <p class="timeline-details">
+                        Completed general core sciences and math curriculum with analytical competencies.
+                    </p>
+                    <div class="timeline-gpa">Percentage: 82%</div>
+                </div>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item">
+                <div class="timeline-badge"></div>
+                <div class="glass-card timeline-content">
+                    <span class="timeline-date">2020 - 2021</span>
+                    <h3 class="timeline-title">Secondary Education</h3>
+                    <h4 class="timeline-subtitle">SVGGHSS</h4>
+                    <p class="timeline-details">
+                        Acquired primary credentials and scholastic foundations.
+                    </p>
+                    <div class="timeline-gpa">Percentage: 82%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       SKILLS SECTION
+       ========================================== -->
+    <section class="section container" id="skills">
+        <div class="section-title-wrap">
+            <span class="section-subtitle">Proficiencies</span>
+            <h2 class="section-title">Technical Skills</h2>
+        </div>
+        
+        <div class="skills-grid">
+            <!-- Programming: Python -->
+            <div class="glass-card skill-card">
+                <div class="skill-icon-container">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2H9a5 5 0 0 0-5 5v3a5 5 0 0 0 5 5h3m0-13a5 5 0 0 1 5 5v3a5 5 0 0 1-5 5H9m3-13v13m0 0h3a5 5 0 0 0 5-5v-3a5 5 0 0 0-5-5h-3"/>
+                    </svg>
+                </div>
+                <h3 class="skill-title">Python</h3>
+                <span class="skill-level">Programming / Advanced</span>
+                <div class="progress-bg">
+                    <div class="progress-fill" style="--skill-level-width: 80%;"></div>
+                </div>
+            </div>
+
+            <!-- Machine Learning -->
+            <div class="glass-card skill-card">
+                <div class="skill-icon-container">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                        <path d="M12 6v12M6 12h12"/>
+                        <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3 class="skill-title">Machine Learning</h3>
+                <span class="skill-level">AI & DS / Basic</span>
+                <div class="progress-bg">
+                    <div class="progress-fill" style="--skill-level-width: 50%;"></div>
+                </div>
+            </div>
+
+            <!-- Data Analytics -->
+            <div class="glass-card skill-card">
+                <div class="skill-icon-container">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="20" x2="18" y2="10" />
+                        <line x1="12" y1="20" x2="12" y2="4" />
+                        <line x1="6" y1="20" x2="6" y2="14" />
+                    </svg>
+                </div>
+                <h3 class="skill-title">Data Analytics</h3>
+                <span class="skill-level">AI & DS / Basic</span>
+                <div class="progress-bg">
+                    <div class="progress-fill" style="--skill-level-width: 55%;"></div>
+                </div>
+            </div>
+
+            <!-- SQL -->
+            <div class="glass-card skill-card">
+                <div class="skill-icon-container">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                    </svg>
+                </div>
+                <h3 class="skill-title">SQL</h3>
+                <span class="skill-level">AI & DS / Basic</span>
+                <div class="progress-bg">
+                    <div class="progress-fill" style="--skill-level-width: 60%;"></div>
+                </div>
+            </div>
+
+            <!-- Git & GitHub -->
+            <div class="glass-card skill-card">
+                <div class="skill-icon-container">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="18" cy="18" r="3" />
+                        <circle cx="6" cy="6" r="3" />
+                        <circle cx="6" cy="18" r="3" />
+                        <path d="M18 15V9a4 4 0 0 0-4-4H9" />
+                        <line x1="6" y1="9" x2="6" y2="15" />
+                    </svg>
+                </div>
+                <h3 class="skill-title">Git & GitHub</h3>
+                <span class="skill-level">AI & DS / Learning</span>
+                <div class="progress-bg">
+                    <div class="progress-fill" style="--skill-level-width: 45%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       PROJECTS SECTION
+       ========================================== -->
+    <section class="section container" id="projects">
+        <div class="section-title-wrap">
+            <span class="section-subtitle">My Portfolio</span>
+            <h2 class="section-title">Academic Projects</h2>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="glass-card project-card">
+                <div class="project-image-wrapper">
+                    <!-- Project 1 Vector Layout Placeholder -->
+                    <svg viewBox="0 0 400 180" class="project-image-svg" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Blueprint grids -->
+                        <g stroke="rgba(0, 242, 254, 0.05)" stroke-width="1">
+                            <line x1="0" y1="40" x2="400" y2="40" />
+                            <line x1="0" y1="90" x2="400" y2="90" />
+                            <line x1="0" y1="140" x2="400" y2="140" />
+                            <line x1="100" y1="0" x2="100" y2="180" />
+                            <line x1="200" y1="0" x2="200" y2="180" />
+                            <line x1="300" y1="0" x2="300" y2="180" />
+                        </g>
+                        <!-- Chatbot interface outline -->
+                        <rect x="130" y="30" width="140" height="120" rx="8" fill="none" stroke="rgba(0, 242, 254, 0.3)" stroke-width="1.5" />
+                        <line x1="130" y1="60" x2="270" y2="60" stroke="rgba(0, 242, 254, 0.3)" stroke-width="1.5" />
+                        <circle cx="150" cy="45" r="4" fill="#00f2fe" />
+                        <!-- Dialogue capsules -->
+                        <rect x="145" y="75" width="80" height="15" rx="5" fill="rgba(0, 242, 254, 0.1)" />
+                        <rect x="175" y="100" width="80" height="15" rx="5" fill="rgba(189, 0, 255, 0.1)" />
+                        <rect x="145" y="125" width="60" height="15" rx="5" fill="rgba(0, 242, 254, 0.1)" />
+                    </svg>
+                </div>
+                
+                <div class="project-details-wrap">
+                    <div class="project-icon-box">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="10" rx="2" />
+                            <circle cx="12" cy="5" r="2" />
+                            <path d="M12 7v4" />
+                            <line x1="8" y1="16" x2="8" y2="16" />
+                            <line x1="16" y1="16" x2="16" y2="16" />
+                        </svg>
+                    </div>
+                    <h3 class="project-title">AI Chatbot using Python</h3>
+                    <p class="project-description">
+                        Academic AI chatbot capable of understanding and responding to user queries. Uses keyword index mapping algorithms to solve input questions.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Rule-based NLP</span>
+                        <span class="tag">AI System</span>
+                    </div>
+                    <a href="https://github.com" target="_blank" class="project-link">
+                        Source Code GitHub
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="glass-card project-card">
+                <div class="project-image-wrapper">
+                    <!-- Project 2 Vector Layout Placeholder -->
+                    <svg viewBox="0 0 400 180" class="project-image-svg" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Blueprint grids -->
+                        <g stroke="rgba(189, 0, 255, 0.05)" stroke-width="1">
+                            <line x1="0" y1="40" x2="400" y2="40" />
+                            <line x1="0" y1="90" x2="400" y2="90" />
+                            <line x1="0" y1="140" x2="400" y2="140" />
+                            <line x1="100" y1="0" x2="100" y2="180" />
+                            <line x1="200" y1="0" x2="200" y2="180" />
+                            <line x1="300" y1="0" x2="300" y2="180" />
+                        </g>
+                        <!-- Prediction Chart lines -->
+                        <path d="M50,140 Q120,80 200,100 T350,40" fill="none" stroke="rgba(189, 0, 255, 0.4)" stroke-width="2.5" />
+                        <path d="M50,140 Q120,110 200,120 T350,70" fill="none" stroke="rgba(0, 242, 254, 0.3)" stroke-width="1.5" stroke-dasharray="4 4" />
+                        <!-- Data nodes -->
+                        <circle cx="50" cy="140" r="5" fill="#bd00ff" />
+                        <circle cx="138" cy="88" r="5" fill="#00f2fe" />
+                        <circle cx="200" cy="100" r="5" fill="#bd00ff" />
+                        <circle cx="350" cy="40" r="6" fill="#00f2fe" />
+                    </svg>
+                </div>
+                
+                <div class="project-details-wrap">
+                    <div class="project-icon-box" style="color: var(--primary-purple);">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+                            <path d="M22 12A10 10 0 0 0 12 2v10z" />
+                        </svg>
+                    </div>
+                    <h3 class="project-title">Student Performance Prediction System</h3>
+                    <p class="project-description">
+                        Machine learning model to predict student academic performance using data analysis techniques. Analyzes parameters like study hours and test scores.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Data Analytics</span>
+                        <span class="tag">Regression</span>
+                    </div>
+                    <a href="https://github.com" target="_blank" class="project-link">
+                        Source Code GitHub
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       ACHIEVEMENTS SECTION (NEW)
+       ========================================== -->
+    <section class="section container" id="achievements">
+        <div class="section-title-wrap">
+            <span class="section-subtitle">Qualifications</span>
+            <h2 class="section-title">Key Achievements</h2>
+        </div>
+        
+        <div class="achievements-grid">
+            <!-- Stat 1 -->
+            <div class="glass-card achievement-card">
+                <svg class="achievement-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                    <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                <div class="achievement-stat">8.5 CGPA</div>
+                <div class="achievement-label">Academic Distinction</div>
+            </div>
+
+            <!-- Stat 2 -->
+            <div class="glass-card achievement-card">
+                <svg class="achievement-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <line x1="2" y1="12" x2="22" y2="12" />
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+                <div class="achievement-stat">AI & DS</div>
+                <div class="achievement-label">Specialist Student</div>
+            </div>
+
+            <!-- Stat 3 -->
+            <div class="glass-card achievement-card">
+                <svg class="achievement-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                    <polyline points="2 17 12 22 22 17" />
+                    <polyline points="2 12 12 17 22 12" />
+                </svg>
+                <div class="achievement-stat">Python</div>
+                <div class="achievement-label">Core Developer</div>
+            </div>
+
+            <!-- Stat 4 -->
+            <div class="glass-card achievement-card">
+                <svg class="achievement-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                </svg>
+                <div class="achievement-stat">Future</div>
+                <div class="achievement-label">AI Engineer</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       SOFT SKILLS & LANGUAGES SECTION
+       ========================================== -->
+    <section class="section container" id="soft-skills">
+        <div class="section-title-wrap">
+            <span class="section-subtitle">Attributes</span>
+            <h2 class="section-title">Soft Skills & Languages</h2>
+        </div>
+        
+        <div class="skills-languages-grid">
+            <!-- Soft Skills -->
+            <div>
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-card">
+                        <div class="soft-skill-icon">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="soft-skill-title">Problem Solving</h4>
+                    </div>
+
+                    <div class="soft-skill-card">
+                        <div class="soft-skill-icon">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="soft-skill-title">Communication</h4>
+                    </div>
+
+                    <div class="soft-skill-card">
+                        <div class="soft-skill-icon">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="soft-skill-title">Teamwork</h4>
+                    </div>
+
+                    <div class="soft-skill-card">
+                        <div class="soft-skill-icon">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="soft-skill-title">Critical Thinking</h4>
+                    </div>
+
+                    <div class="soft-skill-card">
+                        <div class="soft-skill-icon">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="soft-skill-title">Time Management</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="glass-card languages-card">
+                <h3 class="languages-title">Spoken Languages</h3>
+                <div class="lang-list">
+                    <div class="lang-item">
+                        <div class="lang-header">
+                            <span class="lang-name">English</span>
+                            <span class="lang-level">Professional / Fluent</span>
+                        </div>
+                        <div class="lang-bullets">
+                            <div class="lang-bullet fill"></div>
+                            <div class="lang-bullet fill"></div>
+                            <div class="lang-bullet fill"></div>
+                            <div class="lang-bullet fill"></div>
+                            <div class="lang-bullet"></div>
+                        </div>
+                    </div>
+
+                    <div class="lang-item">
+                        <div class="lang-header">
+                            <span class="lang-name">Tamil</span>
+                            <span class="lang-level">Native Speaker</span>
+                        </div>
+                        <div class="lang-bullets">
+                            <div class="lang-bullet fill"></div>
+                            <div class="lang-bullet fill"></div>
+                            <div class="lang-bullet fill"></div>
+                            <div class="lang-bullet fill"></div>
+                            <div class="lang-bullet fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+    <section class="section container" id="contact">
+        <div class="section-title-wrap">
+            <span class="section-subtitle">Reach Out</span>
+            <h2 class="section-title">Contact Me</h2>
+        </div>
+        
+        <div class="contact-grid">
+            <div class="contact-info-cards">
+                <!-- Email Card -->
+                <div class="glass-card contact-card-item">
+                    <div class="contact-icon-wrapper">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p><a href="mailto:boojithaselvakumar@gmail.com">boojithaselvakumar@gmail.com</a></p>
+                    </div>
+                </div>
+
+                <!-- Phone Card -->
+                <div class="glass-card contact-card-item">
+                    <div class="contact-icon-wrapper">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <p><a href="tel:9876543210">+91 9876543210</a></p>
+                    </div>
+                </div>
+
+                <!-- Social Portal Link cards -->
+                <div class="glass-card contact-card-item">
+                    <div class="contact-icon-wrapper">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                        </svg>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Networks</h4>
+                        <p>
+                            <a href="https://github.com" target="_blank" style="margin-right: 1rem;">GitHub</a>
+                            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recruiter Form Visual Structure -->
+            <div class="glass-card contact-form-card">
+                <h3>Get In Touch</h3>
+                <p>Have a question or looking to recruit? Drop a note below.</p>
+                <form action="mailto:boojithaselvakumar@gmail.com" method="post" enctype="text/plain">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Name</label>
+                            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" name="email" class="form-control" placeholder="yourname@domain.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label class="form-label">Subject</label>
+                        <input type="text" name="subject" class="form-control" placeholder="Internship opportunity, Project colab, etc." required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" name="message" placeholder="Type your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">
+                        Send Message
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       FOOTER & COPYRIGHT
+       ========================================== -->
+    <footer>
+        <a href="#home" class="back-to-top" aria-label="Scroll back to top">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="18 15 12 9 6 15"></polyline>
+            </svg>
+        </a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    BOOJITHA<span>.AI</span>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#about" class="footer-link">About</a></li>
+                    <li><a href="#education" class="footer-link">Education</a></li>
+                    <li><a href="#skills" class="footer-link">Skills</a></li>
+                    <li><a href="#projects" class="footer-link">Projects</a></li>
+                    <li><a href="#achievements" class="footer-link">Achievements</a></li>
+                    <li><a href="#contact" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="copyright-divider">
+                <div>&copy; 2028 Boojitha | Artificial Intelligence & Data Science Portfolio</div>
+                <div>All Rights Reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
